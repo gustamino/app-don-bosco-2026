@@ -1,0 +1,22 @@
+{
+  "name": "APP Don Bosco 2026 · Buenos Días",
+  "short_name": "Don Bosco 2026",
+  "description": "Buenos Días de agosto y septiembre con Evangelio, gesto de Don Bosco y Escuchar el corazón.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#d47a2c",
+  "icons": [
+    {
+      "src": "img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
